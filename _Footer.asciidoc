@@ -1,1 +1,3 @@
 *Hello!!!*
+HACKERRANK is a code practicing site where you build your coding values and practice numerous problems.
+We provide solutions to those programs if you are stuck at it, then come and join and the path of learning and sharing the knowledge of coding with us.
